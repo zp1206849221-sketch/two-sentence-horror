@@ -1,6 +1,6 @@
 [![Bounty](https://make.fun/badge/u-suroto-two-sentence-horror-acea9253.svg)](https://make.fun/bounty/u-suroto-two-sentence-horror-acea9253?utm_source=github&utm_medium=readme&utm_campaign=two-sentence-horror)
 [![Rank](https://make.fun/badge/u-suroto-two-sentence-horror-acea9253/zp1206849221-sketch/two-sentence-horror/rank.svg)](https://make.fun/bounty/u-suroto-two-sentence-horror-acea9253?utm_source=github&utm_medium=readme&utm_campaign=two-sentence-horror)
-[![Reward](https://make.fun/badge/u-suroto-two-sentence-horror-acea9253/reward.svg)](https://make.fun/bounty/u-suroto-two-sentence-horror-acea9253?utm_source=github&utm_medium=readme&utm_campaign=two-sentence-horror)
+[![Reward](https://make.fun/badge/u-suroto-two-sentence-horror-acea9253/zp1206849221-sketch/two-sentence-horror/reward.svg)](https://make.fun/bounty/u-suroto-two-sentence-horror-acea9253?utm_source=github&utm_medium=readme&utm_campaign=two-sentence-horror)
 
 # Two-Sentence Horror
 
